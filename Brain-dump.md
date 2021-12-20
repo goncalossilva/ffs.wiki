@@ -54,6 +54,7 @@ Maybe later?
 - Private key/values (used for evaluation, but discarded from analytics)
 - Test mode that crashes if flags are not explicitly set
 - Test annotation that re-runs tests with flag changes
+- Review workflow for setting up new flags
 - Integrations?
 
 ---
